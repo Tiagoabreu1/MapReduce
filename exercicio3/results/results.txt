@@ -1,0 +1,69 @@
+================================================================================
+EXERCÍCIO 3: ANÁLISE DE SENTIMENTOS EM REVIEWS
+================================================================================
+
+😊 DISTRIBUIÇÃO GERAL DE SENTIMENTOS:
+--------------------------------------------------------------------------------
+Negativo        :  7 ( 23.3%) ████
+Neutro          :  7 ( 23.3%) ████
+Positivo        : 16 ( 53.3%) ██████████
+
+📦 ANÁLISE POR PRODUTO:
+--------------------------------------------------------------------------------
+Produto: PROD001 (3 reviews)
+  - Positivo  : 100.0%
+Produto: PROD002 (3 reviews)
+  - Negativo  : 33.3%
+  - Neutro    : 33.3%
+  - Positivo  : 33.3%
+Produto: PROD003 (2 reviews)
+  - Neutro    : 100.0%
+Produto: PROD004 (2 reviews)
+  - Negativo  : 50.0%
+  - Positivo  : 50.0%
+Produto: PROD005 (3 reviews)
+  - Neutro    : 33.3%
+  - Positivo  : 66.7%
+Produto: PROD006 (3 reviews)
+  - Negativo  : 33.3%
+  - Positivo  : 66.7%
+Produto: PROD007 (3 reviews)
+  - Neutro    : 33.3%
+  - Positivo  : 66.7%
+Produto: PROD008 (3 reviews)
+  - Negativo  : 33.3%
+  - Neutro    : 33.3%
+  - Positivo  : 33.3%
+Produto: PROD009 (3 reviews)
+  - Negativo  : 33.3%
+  - Neutro    : 33.3%
+  - Positivo  : 33.3%
+Produto: PROD010 (5 reviews)
+  - Negativo  : 40.0%
+  - Positivo  : 60.0%
+
+📝 TOP PALAVRAS POR SENTIMENTO:
+--------------------------------------------------------------------------------
+Sentimento 'Negativo':
+  - 'decepcionante' (ocorreu 2 vez(es))
+  - 'horrível' (ocorreu 2 vez(es))
+  - 'péssimo' (ocorreu 2 vez(es))
+Sentimento 'Neutro':
+  - 'péssimo' (ocorreu 1 vez(es))
+  - 'qualidade' (ocorreu 1 vez(es))
+  - 'horrível' (ocorreu 1 vez(es))
+Sentimento 'Positivo':
+  - 'recomendo' (ocorreu 4 vez(es))
+  - 'melhor' (ocorreu 4 vez(es))
+  - 'qualidade' (ocorreu 3 vez(es))
+
+🔍 ANÁLISE DE CONCORDÂNCIA (Rating vs Sentimento):
+--------------------------------------------------------------------------------
+Concordância ('Match'): 26 de 30 (86.7%)
+Discordância ('Mismatch'): 4 de 30 (13.3%)
+
+Reviews com discordância:
+  - ID: PROD002, Rating: 1, Sentimento: 'neutro', Texto: 'péssimo produto, qualidade horrível. não recomendo...'
+  - ID: PROD005, Rating: 2, Sentimento: 'neutro', Texto: 'não gostei muito, esperava mais pelo preço....'
+  - ID: PROD006, Rating: 3, Sentimento: 'positivo', Texto: 'é ok, nada demais, poderia ser melhor....'
+  - ID: PROD010, Rating: 3, Sentimento: 'positivo', Texto: 'nada demais, poderia ser melhor....'

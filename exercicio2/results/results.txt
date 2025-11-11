@@ -1,0 +1,90 @@
+================================================================================
+EXERCÍCIO 2: ANÁLISE DE LOGS DE SERVIDOR WEB
+================================================================================
+
+📊 TOP 5 URLs MAIS ACESSADAS:
+--------------------------------------------------------------------------------
+1. /index.html                    :  17 acessos
+2. /about.html                    :   7 acessos
+3. /contact.html                  :   7 acessos
+4. /products.html                 :   7 acessos
+5. /api/data                      :   5 acessos
+
+📊 DISTRIBUIÇÃO DE CÓDIGOS HTTP:
+--------------------------------------------------------------------------------
+HTTP 200 (OK                  ) :  31 requisições
+HTTP 201 (Created             ) :   7 requisições
+HTTP 404 (Not Found           ) :   7 requisições
+HTTP 500 (Internal Server Error) :   5 requisições
+
+📊 TOP 5 IPs COM MAIS REQUISIÇÕES:
+--------------------------------------------------------------------------------
+1. 192.168.1.100        :   4 requisições
+2. 192.168.1.106        :   4 requisições
+3. 192.168.1.107        :   4 requisições
+4. 192.168.1.108        :   4 requisições
+5. 192.168.1.109        :   4 requisições
+
+📊 DISTRIBUIÇÃO DE ACESSOS POR HORA:
+--------------------------------------------------------------------------------
+08:00 | ███ (3)
+09:00 | ██ (2)
+10:00 | ██ (2)
+14:00 | ██ (2)
+15:00 | █ (1)
+16:00 | █████ (5)
+17:00 | █████ (5)
+18:00 | █████ (5)
+19:00 | █████ (5)
+20:00 | ██████████ (10)
+21:00 | ██████████ (10)
+
+📊 TOTAL DE BYTES TRANSFERIDOS POR URL:
+--------------------------------------------------------------------------------
+/products.html                 :    24192 bytes
+/index.html                    :    20978 bytes
+/about.html                    :    16415 bytes
+/api/login                     :     2712 bytes
+/api/data                      :     1134 bytes
+
+📊 A taxa de erros (4xx e 5xx) por hora:
+--------------------------------------------------------------------------------
+08:00 - Taxa de erro: 0.00%
+09:00 - Taxa de erro: 50.00%
+10:00 - Taxa de erro: 50.00%
+14:00 - Taxa de erro: 0.00%
+15:00 - Taxa de erro: 0.00%
+16:00 - Taxa de erro: 20.00%
+17:00 - Taxa de erro: 20.00%
+18:00 - Taxa de erro: 20.00%
+19:00 - Taxa de erro: 40.00%
+20:00 - Taxa de erro: 20.00%
+21:00 - Taxa de erro: 30.00%
+
+📊 Sessões de usuários com base em IP e timestamps:
+--------------------------------------------------------------------------------
+192.168.1.100        : 3 sessões
+192.168.1.101        : 2 sessões
+192.168.1.102        : 1 sessões
+192.168.1.103        : 1 sessões
+192.168.1.104        : 1 sessões
+192.168.1.105        : 1 sessões
+192.168.1.106        : 4 sessões
+192.168.1.107        : 4 sessões
+192.168.1.108        : 4 sessões
+192.168.1.109        : 4 sessões
+192.168.1.110        : 4 sessões
+192.168.1.111        : 2 sessões
+192.168.1.112        : 2 sessões
+192.168.1.113        : 2 sessões
+192.168.1.114        : 2 sessões
+192.168.1.115        : 2 sessões
+
+📊 ACESSOS POR PAÍS:
+--------------------------------------------------------------------------------
+1. BR                             :  11 acessos
+2. US                             :  11 acessos
+3. ES                             :  10 acessos
+4. DE                             :   9 acessos
+5. FR                             :   5 acessos
+6. IT                             :   4 acessos
